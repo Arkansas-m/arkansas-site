@@ -1,135 +1,131 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arkansas | Game Developer Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio website">
+  <title>Your Name — Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <div class="logo">ARKANSAS</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#process">Process</a>
-      <a href="#contact" class="btn-primary">Hire Me</a>
+  <header class="header">
+    <nav class="nav wrap">
+      <a class="logo" href="#home">YOUR<span>LOGO</span></a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#work">Work</a>
+        <a href="#process">Process</a><a class="nav-contact" href="#contact">Let's talk ↗</a>
+      </div>
     </nav>
   </header>
 
-  <div class="hero">
-    <h1>I Build Interactive Worlds & Indie Games</h1>
-    <p>Hi, I'm Arkansas. I design engaging gameplay, atmospheric levels, and creative experiences from concept to playable builds.</p>
-    <a href="#work" class="btn-primary">View Work</a>
-  </div>
+  <main>
+    <section class="hero wrap" id="home">
+      <p class="eyebrow"><i></i> AVAILABLE FOR SELECT PROJECTS</p>
+      <h1>Portfolio<br><span>Website.</span></h1>
+      <p class="intro">I help brands and people turn good ideas into <b>clear, memorable digital experiences.</b></p>
+      <div class="hero-actions">
+        <a class="btn dark" href="#work">Explore my work <span>↘</span></a>
+        <a class="simple-link" href="#contact">Get in touch ↗</a>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-card">
+          <div class="art-top"><span>CREATIVE PORTFOLIO</span><span>2026</span></div>
+          <div class="sphere sphere-one"></div><div class="sphere sphere-two"></div><div class="sphere sphere-three"></div>
+          <div class="art-bottom"><span>IDEAS INTO IMPACT</span><span>✳</span></div>
+        </div>
+        <span class="art-label label-left">DESIGN<br>THAT CONNECTS</span>
+        <span class="art-label label-right">THOUGHTFUL<br>BY DESIGN ↗</span>
+      </div>
+      <div class="hero-footer"><span>SCROLL TO EXPLORE</span><span>↓</span><span>01 / 06</span></div>
+    </section>
 
-  <section class="container" id="about">
-    <div class="about-grid">
-      <div class="avatar">👨‍💻</div>
-      <div class="about-content">
-        <h2>About Me</h2>
-        <p>I'm an indie game developer and creative builder passionate about crafting memorable stories, mysterious worlds, and fun mechanics. I document my development journey and share playable prototypes right here.</p>
-        <div class="skills">
-          <span class="skill-pill">Game Design</span>
-          <span class="skill-pill">Level Building</span>
-          <span class="skill-pill">Storytelling</span>
-          <span class="skill-pill">Prototyping</span>
+    <section class="section wrap" id="about">
+      <p class="eyebrow">01 — ABOUT ME</p>
+      <div class="two-col">
+        <h2>Curious mind.<br><span>Creative approach.</span></h2>
+        <div class="copy">
+          <p class="lead">Hello, I'm <b>Your Name</b> — a creative professional who enjoys making useful things look and feel great.</p>
+          <p>I bring ideas to life through thoughtful design, clear communication, and a little bit of experimentation. I care about the details, but never lose sight of the bigger picture.</p>
+          <div class="tags"><span>Design</span><span>Branding</span><span>UI / UX</span><span>Development</span></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="work-section" id="work">
-    <div class="container">
-      <h2 class="sec-heading">Selected Work</h2>
-      <div class="work-grid">
-        <div class="work-card">
-          <div class="work-thumb">🏡</div>
-          <div class="work-info">
-            <h3>Forest Village & The Maze</h3>
-            <p>An adventure exploration game set in a mysterious woodland village full of secrets and hidden paths.</p>
-            <button class="link-btn" onclick="openModal('Forest Village & The Maze', 'Explore an isolated village surrounded by an ever-changing forest maze. Talk to characters, collect clues, and uncover the secret behind the village.')">View Project Details →</button>
-          </div>
-        </div>
-
-        <div class="work-card">
-          <div class="work-thumb">👻</div>
-          <div class="work-info">
-            <h3>The Last Corridor</h3>
-            <p>A tense puzzle-horror experience inside an abandoned house where every choice matters.</p>
-            <button class="link-btn" onclick="openModal('The Last Corridor', 'Solve environmental puzzles under pressure to unlock doors and escape an eerie abandoned mansion.')">View Project Details →</button>
-          </div>
+    <section class="work-section section" id="work">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">02 — SELECTED WORK</p><h2>Things I've <span>made.</span></h2></div><a class="simple-link" href="#contact">Have a project? ↗</a></div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-art art-one"><small>A / 01</small><div class="browser-card"><div class="browser-dots">● ● ●</div><b>Less noise.<br>More meaning.</b><div class="fake-lines"></div></div></div>
+            <div class="project-meta"><div><h3>North Studio</h3><p>Brand identity · Digital design</p></div><span>↗</span></div>
+          </article>
+          <article class="project">
+            <div class="project-art art-two"><small>B / 02</small><div class="round-type">GOOD<br>THINGS<br>GROW.</div></div>
+            <div class="project-meta"><div><h3>Good Things</h3><p>Campaign · Art direction</p></div><span>↗</span></div>
+          </article>
+          <article class="project">
+            <div class="project-art art-three"><small>C / 03</small><div class="phone"><b>MAKE<br>SPACE<br>FOR IDEAS.</b></div></div>
+            <div class="project-meta"><div><h3>Open Space</h3><p>Web design · Development</p></div><span>↗</span></div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="container" id="process">
-    <h2 class="sec-heading">Case Study & Process</h2>
-    <div class="process-grid">
-      <div class="process-card"><h4>1. Discover</h4><p>Brainstorming core mechanics, atmosphere, and player goals.</p></div>
-      <div class="process-card"><h4>2. Define</h4><p>Structuring levels, story beats, and game rules.</p></div>
-      <div class="process-card"><h4>3. Design</h4><p>I'm still learning how to make characters but I don't know.</p></div>
-      <div class="process-card"><h4>4. Deliver</h4><p>Testing gameplay, refining details, and publishing updates.</p></div>
-    </div>
-  </section>
-
-  <section class="proof-section">
-    <div class="container">
-      <h2 class="sec-heading">Devlogs & Community</h2>
-      <div class="proof-box">
-        <p>"Every great game starts with a small prototype and consistent experimentation. Follow my journey as I turn ideas into playable worlds."</p>
-        <span>— Arkansas, Indie Developer</span>
+    <section class="section wrap" id="process">
+      <p class="eyebrow">03 — HOW I WORK</p>
+      <div class="process-heading"><h2>Good work comes<br>from <span>good thinking.</span></h2><p>A simple, collaborative process keeps every project moving in the right direction.</p></div>
+      <div class="steps">
+        <article><small>01</small><h3>Discover</h3><p>Understand the goals, audience, and challenge.</p></article>
+        <article><small>02</small><h3>Define</h3><p>Shape the direction and make a clear plan.</p></article>
+        <article><small>03</small><h3>Design</h3><p>Explore ideas and turn the best into a solution.</p></article>
+        <article><small>04</small><h3>Deliver</h3><p>Polish, launch, and make sure everything works.</p></article>
       </div>
-      <div class="badges-row">
-        <span class="mini-badge">Devlog #1: First Game</span>
-        <span class="mini-badge">World Building</span>
-        <span class="mini-badge">Mobile Dev Workflow</span>
-        <span class="mini-badge">Indie Projects</span>
+    </section>
+
+    <section class="testimonial">
+      <div class="wrap">
+        <p class="eyebrow">04 — KIND WORDS</p><div class="quote-mark">“</div>
+        <blockquote>Working together felt effortless. The result was thoughtful, polished, and better than we imagined.</blockquote>
+        <div class="person"><span class="avatar">JD</span><div><b>Jordan Davis</b><small>Founder, Example Studio</small></div></div>
+        <div class="clients"><span>CLIENT ONE</span><span>CLIENT TWO</span><span>CLIENT THREE</span><span>CLIENT FOUR</span></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <div class="cta-banner">
-    <h2>Ready to collaborate or share an idea?</h2>
-    <p>Have feedback on my games or want to suggest a new concept?</p>
-    <a href="#contact" class="btn-primary">Get in Touch</a>
-  </div>
-
-  <section class="container" id="contact">
-    <div class="contact-grid">
-      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! Reach out directly via YouTube or Instagram.');">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <textarea rows="4" placeholder="Your Message or Game Idea..." required></textarea>
-        <button type="submit" class="btn-primary">Send Message</button>
-      </form>
-
-      <div class="contact-details">
-        <h3>Contact & Socials</h3>
-        <p>Feel free to reach out for feedback, game ideas, or collaborations through my official channels:</p>
-        <div class="social-grid">
-          <a href="https://youtube.com" target="_blank" rel="noopener" class="social-pill">▶ YouTube</a>
-          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-pill">📸 Instagram</a>
-        </div>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">05 — HAVE SOMETHING IN MIND?</p>
+        <h2>Let's make<br><span>it happen.</span></h2>
+        <p>Have a project, an idea, or just want to say hello? My inbox is always open.</p>
+        <a class="btn light" href="mailto:hello@yourname.com">Start a conversation ↗</a>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <footer>© 2026 Arkansas — Portfolio Website. All rights reserved.</footer>
-
-  <div class="modal" id="projectModal" onclick="if(event.target === this) closeModal()">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal()">✕</button>
-      <h3 id="mTitle"></h3>
-      <p id="mDesc"></p>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <a class="logo" href="#home">YOUR<span>LOGO</span></a>
+      <div><small>GET IN TOUCH</small><a href="mailto:hello@yourname.com">hello@yourname.com</a></div>
+      <div><small>FOLLOW ALONG</small><a href="#">Instagram ↗</a><a href="#">Behance ↗</a><a href="#">LinkedIn ↗</a></div>
+      <a class="back-top" href="#home">BACK TO TOP ↑</a>
     </div>
-  </div>
+    <div class="wrap footer-bottom"><span>© 2026 YOUR NAME. ALL RIGHTS RESERVED.</span><span>MADE WITH CARE.</span></div>
+  </footer>
 
   <script>
-    function openModal(t, d) { document.getElementById('mTitle').innerText = t; document.getElementById('mDesc').innerText = d; document.getElementById('projectModal').classList.add('active'); }
-    function closeModal() { document.getElementById('projectModal').classList.remove('active'); }
+    const menuButton = document.querySelector('.menu-btn');
+    const menu = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', isOpen);
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      menu.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
   </script>
 </body>
 </html>
